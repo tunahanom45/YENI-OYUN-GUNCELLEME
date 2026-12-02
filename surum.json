@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "pck": "oyun_0.1.0.pck",
+  "sha256": "bd8f09fcfbeada388dc2f069fc09551361160397322c94582d940c86e321f5a3",
+  "exe": {
+    "Windows": {
+      "surum": 1,
+      "zip": "exe_win_1.zip",
+      "sha256": "0432a182d69e0687508b07e31e9abb03002aa29fa2c3db6575bb2274672ae18c"
+    }
+  },
+  "kurulum": "YeniOyun_Kurulum.exe",
+  "notes": "- **İlk sürüm.** Oyun `C:\\YeniOyun` klasörüne kurulur; masaüstüne ve Başlat menüsüne kısayol eklenir.\n- **Kendini güncelleme:** Oyun her açılışta yeni sürüm var mı diye bakar, varsa indirip kendini günceller. Hiçbir şey indirip kurman gerekmez.\n- **Deneme alanı:** W A S D ile yürü, Boşluk ile zıpla, sağ tıkla sürükleyerek kamerayı çevir. Oyunun asıl konusu sonraki sürümlerde gelecek."
+}
