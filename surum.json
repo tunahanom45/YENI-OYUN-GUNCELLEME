@@ -1,7 +1,7 @@
 {
-  "version": "0.2.1",
-  "pck": "oyun_0.2.1.pck",
-  "sha256": "0f1aafedb0f1ee58cf69b21312944b6c998927c12e143a7f1d5cafa0f5fd9559",
+  "version": "0.3.0",
+  "pck": "oyun_0.3.0.pck",
+  "sha256": "7f71c0f4ac24471bcca8beb968113fd7480d059d349102a5d10bfe14952e2f72",
   "varlik": 1,
   "exe": {
     "Windows": {
@@ -11,5 +11,5 @@
     }
   },
   "kurulum": "YeniOyun_Kurulum.exe",
-  "notes": "- **Kapılar artık seni itmiyor:** Banka kasasının ve kilitli depoların kapıları içeri doğru açılıyor. Açılırken önünde dursan bile seni yerinden oynatmıyor.\n- **Arabalar yolda takılmıyor:** Park etmiş arabalar kaldırıma yanaştırıldı. Yolun ortası artık boş; kaçarken ve polis arabaları gelirken kimse park etmiş arabaya çarpıp durmuyor.\n- **Kasa dairesi aydınlatıldı:** Tavana ışık panelleri eklendi, içerisi artık karanlık değil.\n- **Daha sade ekran:** Para büyük, seviye ve satış bonusu altında küçük yazıyor; pusulayla üst üste binmiyor. Mesajlar en çok 6 satır görünüyor ve 14 saniye sonra kayboluyor.\n- **Mini harita:** Depolar tek tek harf yerine mor bloklar olarak görünüyor.\n- **Para masası:** 15.000$'lık desteler daha büyük, üstlerinde tutarları yazıyor; masanın üstünde lamba var."
+  "notes": "- **Oyuna ses geldi!** Tabanca ve tüfek sesleri, uzaktan gelen polis ateşi, mermi isabeti, şarjör değiştirme.\n- **Araba sesleri:** hızlandıkça yükselen motor sesi, lastik sürtünmesi, çarpma, kapı sesi, polis sireni. **H** tuşu ile korna.\n- **Soygun sesleri:** kasa matkabı, banka alarm zili, ağır kasa kapısı, kilit açılması, dolap kapağı, para sayma, kelepçe.\n- **Müzik:** sakin şehir müziği; polis peşine düşünce kovalamaca müziğine geçer. Arka planda şehir uğultusu ve ayak sesleri.\n- **Ayarlar menüsü** (ana menüde): tam ekran, grafik kalitesi (Düşük–Çok Yüksek), çözünürlük ölçeği, FPS sınırı, görüş alanı (FOV), fare hassasiyeti, ters Y ekseni, ses seviyeleri (ana, efekt, müzik). Ayarlar kaydedilir."
 }

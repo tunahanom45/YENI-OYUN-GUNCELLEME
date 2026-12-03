@@ -1,5 +1,12 @@
 # Yenilikler
 
+## v0.3.0
+- **Oyuna ses geldi!** Tabanca ve tüfek sesleri, uzaktan gelen polis ateşi, mermi isabeti, şarjör değiştirme.
+- **Araba sesleri:** hızlandıkça yükselen motor sesi, lastik sürtünmesi, çarpma, kapı sesi, polis sireni. **H** tuşu ile korna.
+- **Soygun sesleri:** kasa matkabı, banka alarm zili, ağır kasa kapısı, kilit açılması, dolap kapağı, para sayma, kelepçe.
+- **Müzik:** sakin şehir müziği; polis peşine düşünce kovalamaca müziğine geçer. Arka planda şehir uğultusu ve ayak sesleri.
+- **Ayarlar menüsü** (ana menüde): tam ekran, grafik kalitesi (Düşük–Çok Yüksek), çözünürlük ölçeği, FPS sınırı, görüş alanı (FOV), fare hassasiyeti, ters Y ekseni, ses seviyeleri (ana, efekt, müzik). Ayarlar kaydedilir.
+
 ## v0.2.1
 - **Kapılar artık seni itmiyor:** Banka kasasının ve kilitli depoların kapıları içeri doğru açılıyor. Açılırken önünde dursan bile seni yerinden oynatmıyor.
 - **Arabalar yolda takılmıyor:** Park etmiş arabalar kaldırıma yanaştırıldı. Yolun ortası artık boş; kaçarken ve polis arabaları gelirken kimse park etmiş arabaya çarpıp durmuyor.
