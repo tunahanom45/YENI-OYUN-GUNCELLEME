@@ -1,5 +1,13 @@
 # Yenilikler
 
+## v0.2.1
+- **Kapılar artık seni itmiyor:** Banka kasasının ve kilitli depoların kapıları içeri doğru açılıyor. Açılırken önünde dursan bile seni yerinden oynatmıyor.
+- **Arabalar yolda takılmıyor:** Park etmiş arabalar kaldırıma yanaştırıldı. Yolun ortası artık boş; kaçarken ve polis arabaları gelirken kimse park etmiş arabaya çarpıp durmuyor.
+- **Kasa dairesi aydınlatıldı:** Tavana ışık panelleri eklendi, içerisi artık karanlık değil.
+- **Daha sade ekran:** Para büyük, seviye ve satış bonusu altında küçük yazıyor; pusulayla üst üste binmiyor. Mesajlar en çok 6 satır görünüyor ve 14 saniye sonra kayboluyor.
+- **Mini harita:** Depolar tek tek harf yerine mor bloklar olarak görünüyor.
+- **Para masası:** 15.000$'lık desteler daha büyük, üstlerinde tutarları yazıyor; masanın üstünde lamba var.
+
 ## v0.2.0
 - **Oyunun adı artık Kovala Kaç!** İlk oynanabilir sürüm: Gerçekçi bir şehir bölgesinde banka soygunu, polis kovalamacası ve kaçış.
 - **Gerçekçi görüntü:** Gerçek fotoğraflardan taranmış asfalt, beton, mermer ve tuğla dokuları, gerçek gökyüzü ışığı, yumuşak gölgeler, yansımalar, sis ve titreşimsiz kenar yumuşatma (TAA). Sıva ve tuğla cepheli binalar, sokak lambaları, yangın muslukları gerçek ölçülerde.
